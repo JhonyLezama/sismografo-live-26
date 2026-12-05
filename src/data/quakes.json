@@ -761,5 +761,678 @@
     "tsunami": false,
     "plates": "Sismicidad inducida por minería (Alta Silesia)",
     "summary": "El evento más pequeño y a la vez más insólito de la lista: un temblor inducido por actividad minera que causó una víctima en la cuenca hullera de Silesia."
+  },
+  {
+    "id": "us-us6000ufsm",
+    "place": "Fiji region",
+    "country": "Fiji region",
+    "iso": "FJ",
+    "region": "Oceanía",
+    "date": "2026-12-04",
+    "time": "22:15",
+    "lat": -21.83,
+    "lon": -179.64,
+    "mag": 6.4,
+    "depth": 571,
+    "mmi": "II",
+    "mmiLabel": "Ligero",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": false,
+    "plates": "Sin asignar",
+    "usgsId": "us6000ufsm",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm. Pendiente de revisión.",
+    "gdacsId": "1581057",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm/executive"
+      },
+      {
+        "label": "GDACS · informe",
+        "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581057"
+      }
+    ]
+  },
+  {
+    "id": "us-ci41584824",
+    "place": "7 km WSW of Manhattan Beach, CA",
+    "country": "CA",
+    "iso": "",
+    "region": "Norteamérica",
+    "date": "2026-12-03",
+    "time": "20:05",
+    "lat": 33.85,
+    "lon": -118.48,
+    "mag": 4,
+    "depth": 13,
+    "mmi": "IV",
+    "mmiLabel": "Ligero",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": false,
+    "plates": "Sin asignar",
+    "usgsId": "ci41584824",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824. Pendiente de revisión.",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824/executive"
+      }
+    ]
+  },
+  {
+    "id": "us-aka2026xvdqji",
+    "place": "9 km NW of Point MacKenzie, Alaska",
+    "country": "Alaska",
+    "iso": "US",
+    "region": "Norteamérica",
+    "date": "2026-12-02",
+    "time": "05:09",
+    "lat": 61.41,
+    "lon": -150.12,
+    "mag": 4.8,
+    "depth": 38,
+    "mmi": "IV",
+    "mmiLabel": "Ligero",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": true,
+    "plates": "Sin asignar",
+    "usgsId": "aka2026xvdqji",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji. Pendiente de revisión.",
+    "gdacsId": "1580495",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji/executive"
+      },
+      {
+        "label": "GDACS · informe",
+        "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580495"
+      }
+    ]
+  },
+  {
+    "id": "us-aka2026xuzgkh",
+    "place": "33 km WSW of Nanwalek, Alaska",
+    "country": "Alaska",
+    "iso": "US",
+    "region": "Norteamérica",
+    "date": "2026-12-02",
+    "time": "02:57",
+    "lat": 59.24,
+    "lon": -152.47,
+    "mag": 5.2,
+    "depth": 70,
+    "mmi": "IV",
+    "mmiLabel": "Ligero",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": true,
+    "plates": "Sin asignar",
+    "usgsId": "aka2026xuzgkh",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh. Pendiente de revisión.",
+    "gdacsId": "1580479",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh/executive"
+      },
+      {
+        "label": "GDACS · informe",
+        "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580479"
+      }
+    ]
+  },
+  {
+    "id": "us-nn00927657",
+    "place": "18 km SE of Silver Springs, Nevada",
+    "country": "Nevada",
+    "iso": "",
+    "region": "Norteamérica",
+    "date": "2026-11-30",
+    "time": "18:01",
+    "lat": 39.3,
+    "lon": -119.07,
+    "mag": 4.4,
+    "depth": 6,
+    "mmi": "VI",
+    "mmiLabel": "Fuerte",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": false,
+    "plates": "Sin asignar",
+    "usgsId": "nn00927657",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657. Pendiente de revisión.",
+    "gdacsId": "1580172",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657/executive"
+      },
+      {
+        "label": "GDACS · informe",
+        "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580172"
+      }
+    ]
+  },
+  {
+    "id": "us-us6000uei4",
+    "place": "4 km ESE of Nueva Palestina, Mexico",
+    "country": "Mexico",
+    "iso": "MX",
+    "region": "Norteamérica",
+    "date": "2026-11-30",
+    "time": "13:36",
+    "lat": 16.48,
+    "lon": -93.6,
+    "mag": 6.8,
+    "depth": 139,
+    "mmi": "V",
+    "mmiLabel": "Moderado",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": true,
+    "plates": "Sin asignar",
+    "usgsId": "us6000uei4",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4. Pendiente de revisión.",
+    "gdacsId": "1580128",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4/executive"
+      },
+      {
+        "label": "GDACS · informe",
+        "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580128"
+      }
+    ]
+  },
+  {
+    "id": "us-us6000uee5",
+    "place": "295 km ESE of Attu Station, Alaska",
+    "country": "Alaska",
+    "iso": "US",
+    "region": "Asia",
+    "date": "2026-11-30",
+    "time": "03:07",
+    "lat": 51.77,
+    "lon": 177.15,
+    "mag": 7.4,
+    "depth": 10,
+    "mmi": "VIII",
+    "mmiLabel": "Severo",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": true,
+    "plates": "Sin asignar",
+    "usgsId": "us6000uee5",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5. Pendiente de revisión.",
+    "gdacsId": "1580027",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5/executive"
+      },
+      {
+        "label": "GDACS · informe",
+        "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580027"
+      }
+    ]
+  },
+  {
+    "id": "us-ci41582168",
+    "place": "5 km WSW of Hermosa Beach, CA",
+    "country": "CA",
+    "iso": "",
+    "region": "Norteamérica",
+    "date": "2026-11-29",
+    "time": "04:08",
+    "lat": 33.85,
+    "lon": -118.45,
+    "mag": 4,
+    "depth": 14,
+    "mmi": "IV",
+    "mmiLabel": "Ligero",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": true,
+    "plates": "Sin asignar",
+    "usgsId": "ci41582168",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168. Pendiente de revisión.",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168/executive"
+      }
+    ]
+  },
+  {
+    "id": "us-ci41581824",
+    "place": "7 km WSW of Manhattan Beach, CA",
+    "country": "CA",
+    "iso": "",
+    "region": "Norteamérica",
+    "date": "2026-11-28",
+    "time": "22:08",
+    "lat": 33.85,
+    "lon": -118.48,
+    "mag": 4,
+    "depth": 12,
+    "mmi": "IV",
+    "mmiLabel": "Ligero",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": true,
+    "plates": "Sin asignar",
+    "usgsId": "ci41581824",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581824. Pendiente de revisión.",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581824/executive"
+      }
+    ]
+  },
+  {
+    "id": "us-us6000ue3p",
+    "place": "62 km NNW of Yelizovo, Russia",
+    "country": "Russia",
+    "iso": "RU",
+    "region": "Asia",
+    "date": "2026-11-28",
+    "time": "13:15",
+    "lat": 53.7,
+    "lon": 157.99,
+    "mag": 6.7,
+    "depth": 191,
+    "mmi": "IV",
+    "mmiLabel": "Ligero",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": true,
+    "plates": "Sin asignar",
+    "usgsId": "us6000ue3p",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p. Pendiente de revisión.",
+    "gdacsId": "1579763",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p/executive"
+      },
+      {
+        "label": "GDACS · informe",
+        "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579763"
+      }
+    ]
+  },
+  {
+    "id": "us-aka2026xnvqjt",
+    "place": "10 km WSW of Point MacKenzie, Alaska",
+    "country": "Alaska",
+    "iso": "US",
+    "region": "Norteamérica",
+    "date": "2026-11-28",
+    "time": "06:11",
+    "lat": 61.33,
+    "lon": -150.16,
+    "mag": 4,
+    "depth": 40,
+    "mmi": "III",
+    "mmiLabel": "Ligero",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": true,
+    "plates": "Sin asignar",
+    "usgsId": "aka2026xnvqjt",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xnvqjt. Pendiente de revisión.",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xnvqjt/executive"
+      }
+    ]
+  },
+  {
+    "id": "us-aka2026xhgksb",
+    "place": "10 km WSW of Point MacKenzie, Alaska",
+    "country": "Alaska",
+    "iso": "US",
+    "region": "Norteamérica",
+    "date": "2026-11-24",
+    "time": "16:37",
+    "lat": 61.32,
+    "lon": -150.15,
+    "mag": 4.2,
+    "depth": 45,
+    "mmi": "III",
+    "mmiLabel": "Ligero",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": false,
+    "plates": "Sin asignar",
+    "usgsId": "aka2026xhgksb",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xhgksb. Pendiente de revisión.",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xhgksb/executive"
+      }
+    ]
+  },
+  {
+    "id": "us-us6000ud6h",
+    "place": "Mauritius - Reunion region",
+    "country": "Mauritius - Reunion region",
+    "iso": "",
+    "region": "Oceanía",
+    "date": "2026-11-24",
+    "time": "11:06",
+    "lat": -17.7,
+    "lon": 65.7,
+    "mag": 6.4,
+    "depth": 10,
+    "mmi": "—",
+    "mmiLabel": "Sin datos",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": false,
+    "plates": "Sin asignar",
+    "usgsId": "us6000ud6h",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6h. Pendiente de revisión.",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6h/executive"
+      }
+    ]
+  },
+  {
+    "id": "us-us6000ucvm",
+    "place": "Vanuatu region",
+    "country": "Vanuatu region",
+    "iso": "VU",
+    "region": "Oceanía",
+    "date": "2026-11-23",
+    "time": "02:40",
+    "lat": -13.58,
+    "lon": 172.27,
+    "mag": 6.5,
+    "depth": 598,
+    "mmi": "—",
+    "mmiLabel": "Sin datos",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": true,
+    "plates": "Sin asignar",
+    "usgsId": "us6000ucvm",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucvm. Pendiente de revisión.",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucvm/executive"
+      }
+    ]
+  },
+  {
+    "id": "us-us6000ucly",
+    "place": "238 km SW of Yanglong, China",
+    "country": "China",
+    "iso": "CN",
+    "region": "Asia",
+    "date": "2026-11-21",
+    "time": "10:45",
+    "lat": 37.2,
+    "lon": 96.64,
+    "mag": 5.9,
+    "depth": 10,
+    "mmi": "VII",
+    "mmiLabel": "Mayor",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": false,
+    "plates": "Sin asignar",
+    "usgsId": "us6000ucly",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucly. Pendiente de revisión.",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucly/executive"
+      }
+    ]
+  },
+  {
+    "id": "us-us6000ucij",
+    "place": "105 km NE of Lospalos, Timor Leste",
+    "country": "Timor Leste",
+    "iso": "",
+    "region": "Asia",
+    "date": "2026-11-21",
+    "time": "09:42",
+    "lat": -7.73,
+    "lon": 127.54,
+    "mag": 6.8,
+    "depth": 132,
+    "mmi": "V",
+    "mmiLabel": "Moderado",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": false,
+    "plates": "Sin asignar",
+    "usgsId": "us6000ucij",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucij. Pendiente de revisión.",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucij/executive"
+      }
+    ]
+  },
+  {
+    "id": "us-us6000ucfm",
+    "place": "7 km ENE of Carhuamayo, Peru",
+    "country": "Peru",
+    "iso": "PE",
+    "region": "Sudamérica",
+    "date": "2026-11-21",
+    "time": "00:09",
+    "lat": -10.89,
+    "lon": -75.97,
+    "mag": 6.7,
+    "depth": 125,
+    "mmi": "V",
+    "mmiLabel": "Moderado",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": true,
+    "plates": "Sin asignar",
+    "usgsId": "us6000ucfm",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucfm. Pendiente de revisión.",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucfm/executive"
+      }
+    ]
+  },
+  {
+    "id": "us-ci41364111",
+    "place": "1 km NW of Commerce, CA",
+    "country": "CA",
+    "iso": "",
+    "region": "Norteamérica",
+    "date": "2026-11-20",
+    "time": "11:25",
+    "lat": 34.01,
+    "lon": -118.17,
+    "mag": 3.9,
+    "depth": 15,
+    "mmi": "IV",
+    "mmiLabel": "Ligero",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": true,
+    "plates": "Sin asignar",
+    "usgsId": "ci41364111",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/ci41364111. Pendiente de revisión.",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41364111/executive"
+      }
+    ]
+  },
+  {
+    "id": "us-nc75468702",
+    "place": "10 km NW of Pinnacles, CA",
+    "country": "CA",
+    "iso": "",
+    "region": "Norteamérica",
+    "date": "2026-11-20",
+    "time": "06:49",
+    "lat": 36.61,
+    "lon": -121.21,
+    "mag": 5,
+    "depth": 6,
+    "mmi": "VI",
+    "mmiLabel": "Fuerte",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": true,
+    "plates": "Sin asignar",
+    "usgsId": "nc75468702",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/nc75468702. Pendiente de revisión.",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75468702/executive"
+      }
+    ]
+  },
+  {
+    "id": "us-us7000tyw8",
+    "place": "16 km ESE of Comandău, Romania",
+    "country": "Romania",
+    "iso": "",
+    "region": "Europa",
+    "date": "2026-11-18",
+    "time": "00:48",
+    "lat": 45.69,
+    "lon": 26.45,
+    "mag": 5.3,
+    "depth": 126,
+    "mmi": "IV",
+    "mmiLabel": "Ligero",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": false,
+    "plates": "Sin asignar",
+    "usgsId": "us7000tyw8",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyw8. Pendiente de revisión.",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyw8/executive"
+      }
+    ]
+  },
+  {
+    "id": "us-us7000tymu",
+    "place": "147 km WSW of Tual, Indonesia",
+    "country": "Indonesia",
+    "iso": "ID",
+    "region": "Asia",
+    "date": "2026-11-16",
+    "time": "21:11",
+    "lat": -6.02,
+    "lon": 131.48,
+    "mag": 6.6,
+    "depth": 68,
+    "mmi": "V",
+    "mmiLabel": "Moderado",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": false,
+    "plates": "Sin asignar",
+    "usgsId": "us7000tymu",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/us7000tymu. Pendiente de revisión.",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tymu/executive"
+      }
+    ]
+  },
+  {
+    "id": "us-us7000tx16",
+    "place": "18 km SW of Lata, Solomon Islands",
+    "country": "Solomon Islands",
+    "iso": "",
+    "region": "Asia",
+    "date": "2026-11-09",
+    "time": "03:34",
+    "lat": -10.85,
+    "lon": 165.68,
+    "mag": 6.4,
+    "depth": 17,
+    "mmi": "VII",
+    "mmiLabel": "Mayor",
+    "deaths": 0,
+    "injured": 0,
+    "costM": null,
+    "tsunami": false,
+    "plates": "Sin asignar",
+    "usgsId": "us7000tx16",
+    "needsReview": true,
+    "summary": "Evento añadido automáticamente desde el feed del USGS. Referencia: https://earthquake.usgs.gov/earthquakes/eventpage/us7000tx16. Pendiente de revisión.",
+    "sources": [
+      {
+        "label": "USGS · ficha",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tx16/executive"
+      }
+    ]
   }
 ]
